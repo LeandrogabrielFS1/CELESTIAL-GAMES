@@ -1,0 +1,272 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Importar fontes */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: radial-gradient(ellipse at center, #000000 0%, #0f172a 50%, #1e293b 100%); /* Gradiente radial dark com azul escuro */
+    color: #f1f5f9; /* Cinza muito claro para melhor contraste */
+    line-height: 1.8;
+    min-height: 100vh;
+    overflow-x: hidden; /* Evita scroll horizontal */
+}
+
+/* Animação de fade-in para seções */
+.fade-in {
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header com gradiente avançado e azul mais escuro */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a 0%, #2e415f 50%, #000000 100%); /* Azul escuro intenso */
+    color: #000000;
+    padding: 2rem 3rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.9); /* Sombra profunda com azul */
+    border-bottom: 3px solid #0f172a;
+    backdrop-filter: blur(10px); /* Efeito de vidro */
+}
+
+.cabecalho__logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo__imagem {
+    width: 70px;
+    height: 70px;
+    margin-right: 1.5rem;
+    border-radius: 50%;
+    box-shadow: 0 0 20px rgba(15, 23, 42, 0.8), 0 0 40px rgba(15, 23, 42, 0.4); /* Glow duplo */
+    transition: transform 0.4s ease;
+}
+
+.logo__imagem:hover {
+    transform: rotate(5deg) scale(1.1);
+}
+
+.logo__titulo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    font-weight: 900;
+    text-shadow: 0 0 20px rgb(0, 0, 0), 0 0 40px rgba(15, 23, 42, 0.5); /* Glow intenso */
+    letter-spacing: 2px;
+}
+
+.cabecalho__menu {
+    font-size: 2.5rem;
+    cursor: pointer;
+    display: none;
+    color: #f1f5f9;
+    transition: all 0.4s ease;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+.cabecalho__menu:hover {
+    color: #000b27;
+    transform: scale(1.2);
+}
+
+/* Menu lateral com gradiente radial e azul mais escuro */
+.menu {
+    position: fixed;
+    left: -320px;
+    top: 120px;
+    width: 320px;
+    height: calc(100vh - 120px);
+    background: radial-gradient(circle, #0f172a 0%, #1e293b 70%, #000000 100%); /* Gradiente radial */
+    color: #f1f5f9;
+    transition: left 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Transição suave */
+    z-index: 999;
+    overflow-y: auto;
+    box-shadow: 8px 0 40px rgba(15, 23, 42, 1);
+    border-radius: 0 20px 20px 0;
+    border-right: 2px solid #0f172a;
+}
+
+.menu__conta {
+    text-align: center;
+    padding: 2rem;
+    border-bottom: 1px solid rgba(241, 245, 249, 0.3);
+    background: rgba(0, 0, 0, 0.4);
+    border-radius: 0 20px 0 0;
+}
+
+.conta__avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 4px solid #000000;
+    box-shadow: 0 0 25px rgba(15, 23, 42, 0.9), 0 0 50px rgba(15, 23, 42, 0.4);
+}
+
+.conta__nome {
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    text-shadow: 0 0 15px rgba(15, 23, 42, 0.8);
+}
+
+.menu__lista {
+    list-style: none;
+    padding: 2rem;
+}
+
+.menu__item {
+    margin-bottom: 2rem;
+}
+
+.menu__link {
+    color: #f1f5f9;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+.menu__link:hover {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    transform: translateX(10px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.8);
+    border-color: #0f172a;
+}
+
+.link__ativo {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    box-shadow: 0 0 30px rgba(15, 23, 42, 1);
+    border-color: #0f172a;
+}
+
+.link__icone {
+    margin-right: 1.5rem;
+    font-size: 1.5rem;
+    filter: drop-shadow(0 0 5px rgba(15, 23, 42, 0.8)); /* Brilho nos ícones */
+}
+
+.menu__divisor {
+    border: none;
+    border-top: 1px solid rgba(241, 245, 249, 0.2);
+    margin: 1.5rem 0;
+}
+
+/* Main */
+main {
+    margin-top: 120px;
+    padding: 4rem 3rem;
+}
+
+.conteudo {
+    margin-bottom: 4rem;
+    background: rgba(3, 1, 16, 0.5);
+    padding: 3rem;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(55, 41, 174, 0.9), inset 0 0 20px rgba(0, 0, 0, 0.3); /* Sombra interna */
+    border: 1px solid rgba(0, 0, 0, 0.5);
+}
+
+.conteudo__titulo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    color: #000000;
+    text-shadow: 0 0 25px rgb(113, 109, 181), 0 0 50px rgba(0, 0, 0, 0.5);
+    letter-spacing: 3px;
+}
+
+.conteudo__texto {
+    margin-bottom: 2rem;
+    font-weight: 400;
+    font-size: 1.1rem;
+}
+
+.conteudo__lista {
+    list-style: disc;
+    margin-left: 2.5rem;
+    margin-bottom: 2.5rem;
+}
+
+.conteudo__botao {
+    display: inline-block;
+    background: linear-gradient(135deg, #b3bbd0 0%, #000000 50%, #000000 100%);
+    color: #f1f5f9;
+    padding: 1rem 3rem;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    transition: all 0.5s ease;
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.8);
+    border: 2px solid #0f172a;
+}
+
+.conteudo__botao:hover {
+    transform: scale(1.1) translateY(-5px);
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 1);
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+/* Carrossel com gradiente e efeitos */
+.carrossel {
+    margin-top: 4rem;
+}
+
+.carrossel__titulo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: #2a385a;
+    text-shadow: 0 0 25px rgb(0, 0, 0);
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.carrossel__container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgb(0, 0, 0), inset 0 0 30px rgba(15, 23, 42, 0.5);
+    background: radial-gradient(circle, #41588d 0%, #000000 100%);
+    border: 2px solid #000000;
+}
+
+.carrossel__imagens {
+    display: flex;
+    transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.carrossel__imagem {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 25px;
+    filter: brightness(0.9) contrast(1.1); /* Ajuste visual */
+}
+
+.carrossel__botoes {
+    position: absolute;
+    top:

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de jogos - Dark Mode</title>
+    <link rel="shortcut icon" href="./imagens/icone_jogos.png" type="image/x-icon">
+    <!-- Google Fonts para letras bonitas -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome para ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="cabecalho__logo">
+            <img src="img/JASON.jfif" alt="Logo do Portal de Jogos" class="logo__imagem">
+            <h1 class="logo__titulo">CELESTIAL GAMES</h1>
+        </div>
+        <span class="cabecalho__menu" id="icone__menu"><i class="fas fa-bars"></i></span>
+    </header>
+    <nav class="menu" id="menu">
+        <div class="menu__conta">
+            <img src="imagens/avatar_usuario.png" alt="Avatar do usuário." class="conta__avatar">
+            <h2 class="conta__nome">Nome do Jogador</h2>
+        </div>
+        <ul class="menu__lista">
+            <li class="menu__item">
+                <a href="#" class="menu__link"><i class="fas fa-gamepad link__icone"></i>Jogos de Ação</a>
+                <hr class="menu__divisor">
+            </li>
+            <li class="menu__item">
+                <a href="#" class="menu__link"><i class="fas fa-chess link__icone"></i>Estratégia</a>
+                <hr class="menu__divisor">
+            </li>
+            <li class="menu__item">
+                <a href="#" class="menu__link link__ativo"><i class="fas fa-star link__icone"></i>Dicas e Reviews</a>
+                <hr class="menu__divisor">
+            </li>
+            <li class="menu__item">
+                <a href="#" class="menu__link"><i class="fas fa-users link__icone"></i>Multiplayer</a>
+                <hr class="menu__divisor">
+            </li>
+            <li class="menu__item">
+                <a href="#" class="menu__link"><i class="fas fa-dungeon link__icone"></i>Jogos Indie</a>
+                <hr class="menu__divisor">
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section class="conteudo fade-in">
+            <h2 class="conteudo__titulo">BEM VINDO SO PARAISO GAMER</h2>
+            <p class="conteudo__texto">Explore o mundo dos jogos, descubra dicas, reviews e os melhores títulos para todas as plataformas.</p>
+            <p class="conteudo__texto">Temos jogos para todos os estilos:</p>
+            <ul class="conteudo__lista">
+                <li class="conteudo__item">Ação intensa com gráficos impressionantes.</li>
+                <li class="conteudo__item">Estratégia para mentes táticas.</li>
+                <li class="conteudo__item">Multiplayer para jogar com amigos.</li>
+                <li class="conteudo__item">Jogos indie criativos e únicos.</li>
+                <li class="conteudo__item">Reviews honestas e dicas avançadas.</li>
+                <li class="conteudo__item">E muito mais no universo gamer...</li>
+            </ul>
+            <a href="#" class="conteudo__botao">Explorar Jogos</a>
+        </section>
+        <section class="carrossel fade-in">
+            <h2 class="carrossel__titulo">FAVORITOS DA GALERA</h2>
+            <div class="carrossel__container" id="carrossel">
+                <div class="carrossel__imagens">
+                    <img src="../site prof henrique/img/RED DEAD.avif" alt="Jogo 1" class="carrossel__imagem">
+                    <img src="../site prof henrique/img/LITLE NIGTHMAERS.jpg" alt="Jogo 2" class="carrossel__imagem">
+                    <img src="../site prof henrique/img/MORTAL KOMBAT.png" alt="Jogo 3" class="carrossel__imagem">
+                </div>
+                <div class="carrossel__botoes" id="botao-esquerdo"><i class="fas fa-chevron-left"></i></div>
+                <div class="carrossel__botoes" id="botao-direito"><i class="fas fa-chevron-right"></i></div>
+                <div class="paginacao" id="paginacao"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <img src="imagens/icone_jogos.png" alt="Ícone de jogos" class="rodape__imagem">
+        <p class="rodape__texto">Site criado para gamers. Todos os direitos reservados &copy; 2023</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
